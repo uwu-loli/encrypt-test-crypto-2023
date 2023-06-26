@@ -1,0 +1,7 @@
+{
+  "name": "encrypt-test-crypto-2023",
+  "tech": "crypto",
+  "year": 2023,
+  "commitDate": "26-06-2023-16-19-35",
+  "description": "Эксперименты с шифрованием встроенных ресурсов через include_crypt"
+}
